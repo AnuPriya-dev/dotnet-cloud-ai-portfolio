@@ -1,0 +1,15 @@
+flowchart LR
+    Customer[Customer / Operator]
+    Portal[Web Portal]
+    API[Platform API]
+    CRM[CRM]
+    DAM[Digital Asset Management]
+    Broker[(Message Broker)]
+    Delivery[Email / SMS / Web Delivery]
+    Audit[(Audit Store)]
+
+    Customer --> Portal --> API
+    API <--> CRM
+    API <--> DAM
+    API --> Broker --> Delivery
+    API --> Audit
